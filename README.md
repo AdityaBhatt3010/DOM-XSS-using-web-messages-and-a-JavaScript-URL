@@ -1,4 +1,4 @@
-# 🎯 **DOM XSS Using Web Messages (window.postMessage → innerHTML Sink)**
+# 🎯 **DOM XSS Using Web Messages and Javascript URL (window.postMessage → innerHTML Sink)**
 
 **Write-Up by Aditya Bhatt | DOM-Based XSS | Web Message Injection | BurpSuite**
 
